@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directories:
+      - '/'
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 5
+    assignees:
+      - JamesMClarke
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
+    groups:
+      cargo-minor-patch:
+        patterns: ['*']
+        update-types: ['minor', 'patch']
