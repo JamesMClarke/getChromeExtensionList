@@ -12,6 +12,9 @@ updates:
       - dependency-name: '*'
         update-types: ['version-update:semver-major']
     groups:
+      cargo-security:
+        applies-to: security-updates
+        patterns: ['*']
       cargo-minor-patch:
         patterns: ['*']
         update-types: ['minor', 'patch']
